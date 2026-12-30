@@ -8,15 +8,11 @@ public:
         }
         for(auto &it : arr){
             if(mpp[it] == 1){
-                a.push_back(it);
+                k--;
+                if(k == 0)return it;
             }
 
         }
-        if(a.size() < k){
-            return "";
-        }
-        else{
-            return a[k-1];
-        }
+        return "";
     }
 };
